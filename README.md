@@ -4,7 +4,7 @@ Backup download files for the My Life 1.0 app. The app downloads these files onl
 
 ## Hafazan Check model
 
-`ggml-quran-base-q5_1.bin` (about 57 MB) is in the Releases section.
+`ggml-quran-base-q5_1.bin` (about 57 MB) is in this repository (root folder).
 
 This is not My Life 1.0 code. It is the work of others, shared under the Apache License 2.0:
 
